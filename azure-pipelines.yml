@@ -26,6 +26,9 @@ steps:
     versionSpec: '$(python.version)'
   displayName: 'Use Python $(python.version)'
 
+- task: MicrosoftSecurityDevOps@1
+  displayName: 'Microsoft Security DevOps'
+
 - script: |
     python -m pip install --upgrade pip
     pip install -r requirements.txt
